@@ -1,0 +1,6 @@
+{
+  "name": "ORION - PUBG 2025 Dashboard",
+  "description": "Interactive 12-axis player metrics radar and historical telemetry screen for PUBG Battlegrounds in 2025.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
